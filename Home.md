@@ -1,6 +1,4 @@
 # Cosmic Tea Clone Methodology
-
-
 ## Recon
 First perform an nmap scan of the network:
 + [LINK]
@@ -16,6 +14,10 @@ Furthermore you can run Nessus against the remote hosts: [LINK]
 
 ## Exploitation
 
+### Windows
+If the remote host is running windows, check if it is vulnerable to eternal-blue
+Reference: [LINK]
+
 ### NetBIOS / SMB
 If you see the following ports you are working with NetBios or SMB:
 + UDP 137: Name Services
@@ -23,7 +25,7 @@ If you see the following ports you are working with NetBios or SMB:
 + TCP 139: Session Services
 + TCP 445
 
-Refer to the following section for NetBios / SMB enumeraton: [LINK]
+Refer to the following section for NetBios / SMB enumeration: [LINK]
 
 ### SNMP
 If you see the following ports, you are working with SNMP:
@@ -34,6 +36,10 @@ Reference: [LINK]
 
 ### SSH
 Run brute force tools: [LINK]
+
+### VNC
+Run brute force tools: [LINK]
+Use Known VNC Exploits: [LINK]
 
 ### Web app
 
@@ -48,6 +54,33 @@ Perform MitM with ettercap: [LINK]
 
 Perform MitM with Bettercap and ARP Spoofing (NOTE: Put HTTPS stuff here too): [LINK]
 
+## Post-Exploitation
+
+### Initial Compromise
+
+When you compromise a new host, first set up some form of persistence so you don't have to rely on your initial exploit to get back into the host.
+Reference: [LINK]
+
+Gather info about the current environment host. 
+Reference: [LINK]
+
+Remember to fetch all the credentials: [LINK]
+Remember you can use the gathered hashes for pass-the-hash attacks: [LINK]
+
+### Privilege Escalaton
+#### Windows
+Enumerate the system: [LINK]
+
+Use publicly available exploits: [LINK]
+Use DLL Hijacking: [LINK]
+Use Unquoted Service Paths: [LINK]
+
+#### Linux
+Use publicly available exploits: [LINK]
+
+### Set Up Pivoting
+
+Set up pivoting: [LINK]
 
 
 
