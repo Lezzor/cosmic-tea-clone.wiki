@@ -1,21 +1,24 @@
 # Cosmic Tea Clone Methodology
 ## Recon
-First perform an nmap scan of the network:
-+ [LINK]
+First perform an nmap scan of the network
+Reference: [LINK]
 
-Kick off the responder listener: [LINK]
+Kick off the responder listener
+Reference: [LINK]
 
 Boot up a Wireshark session
 
 After identifying the remote hosts, perform DNS recon using:
-+ [LINK]
+Reference: [LINK]
 
-Furthermore you can run Nessus against the remote hosts: [LINK]
+Run Nessus against the remote hosts
+Reference: [LINK]
 
 ## Exploitation
 
 ### Windows
 If the remote host is running windows, check if it is vulnerable to eternal-blue
+
 Reference: [LINK]
 
 ### NetBIOS / SMB
@@ -25,7 +28,8 @@ If you see the following ports you are working with NetBios or SMB:
 + TCP 139: Session Services
 + TCP 445
 
-Refer to the following section for NetBios / SMB enumeration: [LINK]
+Perform NetBios / SMB enumeration
+Reference:[LINK]
 
 ### SNMP
 If you see the following ports, you are working with SNMP:
