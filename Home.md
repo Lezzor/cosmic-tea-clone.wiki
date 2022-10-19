@@ -1,9 +1,7 @@
 # Cosmic Tea Clone Methodology
 
-## Recon
 
-### Information Gathering
-#### General Scanning
+## Recon
 First perform an nmap scan of the network:
 + [LINK]
 
@@ -16,9 +14,9 @@ After identifying the remote hosts, perform DNS recon using:
 
 Furthermore you can run Nessus against the remote hosts: [LINK]
 
-### Exploitation
+## Exploitation
 
-#### NetBIOS / SMB
+### NetBIOS / SMB
 If you see the following ports you are working with NetBios or SMB:
 + UDP 137: Name Services
 + UDP 138: Datagram Services
@@ -27,21 +25,21 @@ If you see the following ports you are working with NetBios or SMB:
 
 Refer to the following section for NetBios / SMB enumeraton: [LINK]
 
-#### SNMP
+### SNMP
 If you see the following ports, you are working with SNMP:
 + UDP 161
 + UDP 162
 
 Reference: [LINK]
 
-#### SSH
+### SSH
 Run brute force tools: [LINK]
 
-#### Web app
+### Web app
 
 If there is any login or basic authentication pages, run brute force tools: [LINK]
 
-#### Sniffing
+### Sniffing
 Review wireshark output: [LINK]
 
 Perform responder and multirelay attack: [LINK]
