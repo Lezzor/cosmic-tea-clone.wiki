@@ -2,7 +2,6 @@
 SMB Nmap scans:
 + Quick enum: `sudo nmap -sV -p445 --script=smb-enum --script-args=unsafe-1 -T4 <IP>`
 + Vuln: `sudo nmap -sV -p445 --script 'not brute and not dos and smb-*' -vv -d --script-args=unsafe=1 -T4 -oA <subdomain>_smb_vuln <IP>`
-+ 
 
 List Shares:
 + `smbmap -H <IP>`
