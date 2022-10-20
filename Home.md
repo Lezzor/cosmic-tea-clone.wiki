@@ -65,15 +65,15 @@ Reference: [LINK]
 Gather info about the current environment host. 
 Reference: [LINK]
 
-Remember to fetch all the credentials: [LINK]
+Remember to fetch all the credentials: [LINK]  
 Remember you can use the gathered hashes for pass-the-hash attacks: [LINK]
 
 ### Privilege Escalaton
 #### Windows
 Enumerate the system: [LINK]
 
-Use publicly available exploits: [LINK]
-Use DLL Hijacking: [LINK]
+Use publicly available exploits: [LINK]  
+Use DLL Hijacking: [LINK]  
 Use Unquoted Service Paths: [LINK]
 
 #### Linux
