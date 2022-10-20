@@ -1,7 +1,7 @@
 # Cosmic Tea Clone Methodology
 ## Recon
-First perform an nmap scan of the network
-Reference: [LINK]
+First perform an nmap scan of the network and its associated hosts
+Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Nmap-Scanning)
 
 Kick off the responder listener
 Reference: [LINK]
