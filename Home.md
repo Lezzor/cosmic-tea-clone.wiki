@@ -8,8 +8,7 @@ Reference: [LINK]
 
 Boot up a Wireshark session
 
-After identifying the remote hosts, perform DNS recon using:
-Reference: [LINK]
+After identifying the remote hosts, perform DNS recon: [LINK]
 
 Run Nessus against the remote hosts
 Reference: [LINK]
