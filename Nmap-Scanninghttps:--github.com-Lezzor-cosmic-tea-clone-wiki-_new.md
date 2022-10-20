@@ -10,8 +10,8 @@ Scan a remote host using:
 
 If the Nmap scan is interrupted mid-execution, you can resume the scan using:
 `sudo nmap --resume <file>.nmap`
-Note: This only works if the scan was against multiple machines
 
+Note: This only works if the scan was against multiple machines
 
 Idle Scan: Perform scan on behalf of a different IP address
 `-sI <zombie_IP:zombie_Port>` 
