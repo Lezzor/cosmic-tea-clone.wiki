@@ -1,7 +1,7 @@
 # Nmap Scanning
 
 Host identification:
-`sudo nmap -sn -T4 -n <IP>/<subnet>`
+`sudo nmap -vv -sn -T4 -n <IP>/<subnet>`
 
 `netdiscover -r 10.10.10.0/24`
 
