@@ -1,6 +1,7 @@
 # DNS Recon
 ## DNS Enumeration Tools
 ### Fierce
+Usage:
 `fierce -dns els-dns.site`
 
 Can specify DNS server using
