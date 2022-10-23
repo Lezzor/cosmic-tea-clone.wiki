@@ -18,6 +18,14 @@ If the remote host is running windows, check if it is vulnerable to eternal-blue
 
 Reference: [LINK]
 
+### Portmapper
+Portmapper ports:
++ TCP/UDP 111
++ TCP/UDP 32771
+
+Reference: [LINK]
+
+
 ### NetBIOS / SMB
 If you see the following ports you are working with NetBios or SMB:
 + UDP 137: Name Services
