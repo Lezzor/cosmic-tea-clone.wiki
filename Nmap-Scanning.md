@@ -1,5 +1,3 @@
-# Nmap Scanning
-
 Host identification:
 `sudo nmap -vv -sn -T4 -n <IP>/<subnet>`
 
