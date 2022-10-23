@@ -1,4 +1,3 @@
-# Pivoting
 ## Autoroute
 Once you boot up a meterpreter session on a remote host, you can route your Metasploit traffic through that remote host using the autoroute module:
 ``` 
