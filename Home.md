@@ -23,7 +23,7 @@ Portmapper ports:
 + TCP/UDP 111
 + TCP/UDP 32771
 
-Reference: [LINK]
+Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Portmapper)
 
 
 ### NetBIOS / SMB
