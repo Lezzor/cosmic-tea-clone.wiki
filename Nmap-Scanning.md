@@ -8,6 +8,10 @@ Host identification:
 Scan a remote host using:
 `sudo nmap -p- -sC -sV -vv -T4 -oA <subdomain> <target>`
 
+Then scan for UDP Ports:
+
+`sudo nmap -sU -p- -sC -sV -vv -T4 -oA <subdomain>_udp <target>`
+
 If the Nmap scan is interrupted mid-execution, you can resume the scan using:
 `sudo nmap --resume <file>.nmap`
 
