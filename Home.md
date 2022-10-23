@@ -45,6 +45,13 @@ Use Known VNC Exploits: [LINK]
 
 If there is any login or basic authentication pages, run brute force tools: [LINK]
 
+### NFS
+If you see the following ports, you are working with SNMP:
++ TCP 2049
++ UDP 2049
+
+Reference: [LINK]
+
 ### Sniffing
 Review wireshark output: [LINK]
 
