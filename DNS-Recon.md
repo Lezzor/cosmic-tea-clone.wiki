@@ -1,4 +1,3 @@
-# DNS Recon
 ## DNS Enumeration Tools
 ### Fierce
 Usage:
