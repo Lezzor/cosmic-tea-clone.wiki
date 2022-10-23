@@ -1,5 +1,3 @@
-# NFS
-
 Identify NFS:
 ``` bash
 sudo nmap -sT -sV -sU -p 2049 <IP>
