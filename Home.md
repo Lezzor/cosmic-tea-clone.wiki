@@ -80,7 +80,7 @@ Use publicly available exploits: [LINK]
 
 ### Set Up Pivoting
 
-Set up pivoting: [LINK]
+Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
 
 
 
