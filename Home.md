@@ -83,7 +83,7 @@ When you compromise a new host, first set up some form of persistence so you don
 Reference: [LINK]
 
 Gather info about the current environment host.     
-Linux Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Enumeration)
++ Linux Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Enumeration)
 
 Remember to fetch all the credentials: [LINK]  
 Remember you can use the gathered hashes for pass-the-hash attacks: [LINK]
