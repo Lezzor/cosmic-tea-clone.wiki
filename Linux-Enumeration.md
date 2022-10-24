@@ -25,15 +25,14 @@ tar -xf unix-privesc-check-1.4.tar.gz
 
 # Manual Enumeration
 ## Network Enumeration
-`ifconfig -a`: Network interfaces 
-`route -n`: Network Routes 
-`traceroute -n <IP>`: Identify network hops between hosts 
-`cat /etc/resolv.conf`: Identify DNS Server and AD 
-`arp -en`: ARP Cache to identify other hosts 
-
-`netstat -auntp`: Identify active connections 
-`lsof`: Check listening ports 
-`ss -twurp`: View active connections 
++ `ifconfig -a`: Network interfaces 
++ `route -n`: Network Routes 
++ `traceroute -n <IP>`: Identify network hops between hosts 
++ `cat /etc/resolv.conf`: Identify DNS Server and AD 
++ `arp -en`: ARP Cache to identify other hosts 
++ `netstat -auntp`: Identify active connections 
++ `lsof`: Check listening ports 
++ `ss -twurp`: View active connections 
 
 Fetch active connections with only awk, grep, and TCP access:
 ```bash
