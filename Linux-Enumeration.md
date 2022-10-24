@@ -25,6 +25,7 @@ tar -xf unix-privesc-check-1.4.tar.gz
 
 # Manual Enumeration
 ## Network Enumeration
+Identify hosts on internal network:
 + `ifconfig -a`: Network interfaces 
 + `route -n`: Network Routes 
 + `traceroute -n <IP>`: Identify network hops between hosts 
@@ -60,12 +61,12 @@ NR > 1 {{if(NR==2)print "Local - Remote";local=getIP($2);remote=getIP($3)}{print
 Test outbound connections using portquiz.net: `nmap -sT -p- portquiz.net`
 
 ## System Information
-OS Version
+OS Version for finding exploits: 
 + `uname -a`: Kernel Version
 + `cat /etc/issue`: OS
 + `cat /etc/*-release`: OS
 
-User Information:
+Enumerate users to identify targets:
 + `id`: Current user information
 + `grep $USER /etc/passwd`: User information
 + `lastlog`: Recent logins
@@ -74,17 +75,17 @@ User Information:
 + `echo $PATH`: View PATH variable
 
 
-All users and GID Information:
+All users and GID Information for target root users:
 ``` bash
 for user in $(cat /etc/passwd | cut -f1 -d":"); do id $user; done
 ```
 
-Run `id` RAW:
+Run `id` RAW in case of EDR:
 ``` bash
 awk -F: 'END {print "uid:"u" gid:"g" groups:"gg}{if($1=="Uid"){split($2,a," ");u=a[1]}if($1=="Gid"){split($2,a," ");g=a[1]}if($1=="Groups"){gg=$2}}' /proc/self/status
 ```
 
-Check access
+Check access for commonly used programs and target users:
 + `cat /etc/passwd`: Read passwd file
 + `cat /etc/sudoers`: Review sudoers file
 + `cat /root/.bash_history`: Read root's recent commands
@@ -97,14 +98,14 @@ cat /etc/passwd | cut -f1,3,4 -d":" | grep "0:0" | cut -f1 -d":" | awk '{print $
 ```
 
 
-Cronjob and processes:
+Cronjob and processes which might be abused:
 + `cat /etc/crontab && ls -als /etc/cron*` : View all cronjobs
 + `find /etc/cron* -type f -perm -o+w -exec ls -l {}\;` : Find world writable cronjobs
 + `ps auxwww`: List running processes
 + `ps -u root`: List processes running as root
 + `ps -u $USER`: List processes run by the current user
 
-Privilege abuse indicators:
+Privilege abuse vectors:
 + `sudo -l | grep vim`: Check if breakout program can be sudo'd
 + `sudo -l | grep vi`: Check if breakout program can be sudo'd
 + `sudo -l | grep nmap`: Check if breakout program can be sudo'd
@@ -117,7 +118,7 @@ Privilege abuse indicators:
 Enumerate packages and versions:
 * `dpkg -l`: Review installed packages
 
-Review software versions:
+Review software versions to search for exploits:
 ``` bash
 sudo -V
 httpd -v
@@ -126,7 +127,7 @@ mysql -V
 sendmail -d0.1
 ```
 
-Print process binary/paths and permissions:
+Print process binary/paths and permissions for excessive permissions:
 ``` bash
 ps aux | awk '{print $11}' | xargs -r ls -la 2>/dev/null | awk '!x[$0]++'
 ```
