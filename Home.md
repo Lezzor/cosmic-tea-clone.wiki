@@ -22,7 +22,7 @@ Reference: [LINK]
 SMTP Ports:
 + TCP 25
 
-Reference: [LINK]
+Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/SMTP)
 
 ### Portmapper
 Portmapper ports:
