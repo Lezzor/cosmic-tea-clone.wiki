@@ -3,6 +3,7 @@ LinEnum: https://github.com/rebootuser/LinEnum
 Usage: `./LinEnum.sh -r report -e /tmp/ -t \e[00m\n`
 
 We can use LinPrivChecker for searching for Priv Esc methods: https://github.com/sleventyeleven/linuxprivchecker
+
 Usage Python2 : 
 ```bash
 wget https://raw.githubusercontent.com/sleventyeleven/linuxprivchecker/master/linuxprivchecker.py
