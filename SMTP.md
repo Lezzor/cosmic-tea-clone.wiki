@@ -2,7 +2,7 @@
 
 Verb and feature enumeration: `nmap --script smtp-commands <IP> -p 25`
 
-Enumeration and Vuln Scanning: `nmap --script=smtp-commands,smtp-enum-users,smtp-vuln-cve2010-4344,smtp-vuln-cve2011-1720,smtp-vuln-cve2011-1764 -p 25 $ip`
+Enumeration and Vuln Scanning: `nmap --script=smtp-commands,smtp-enum-users,smtp-vuln-cve2010-4344,smtp-vuln-cve2011-1720,smtp-vuln-cve2011-1764 -p 25 <IP>`
 
 
 Connect to remote host (banner discloses version, features, and verbs):
