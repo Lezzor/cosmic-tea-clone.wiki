@@ -28,7 +28,7 @@ Responses:
 + Invalid user: `550 5.1.1`
 
 
-### VRFY
+### EXPN
 EXPN User Enumeration:
 ``` SMTP
 HELO tester.localdomain
@@ -38,7 +38,7 @@ Responses:
 + Valid user: `250 2.1.5`
 + Invalid user: `550 5.1.1`
 
-### EXPN
+### VRFY
 VRFY User Enumeration:
 ``` SMTP
 HELO tester.localdomain
