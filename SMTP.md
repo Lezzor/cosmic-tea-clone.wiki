@@ -3,7 +3,7 @@
 Verb and feature enumeration: `nmap --script smtp-commands <IP> -p 25`
 
 Connect to remote host (banner discloses version, features, and verbs):
-* `nc <IP> <PORTs>
+* `nc <IP> <PORTs>`
 * `telnet <IP> <PORTs>`
 
 Pentest Monkey User Enumeration script: http://pentestmonkey.net/tools/user-enumeration/smtp-user-enum
