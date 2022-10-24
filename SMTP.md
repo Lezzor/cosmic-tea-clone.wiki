@@ -11,7 +11,7 @@ Pentest Monkey User Enumeration script: http://pentestmonkey.net/tools/user-enum
 Usage: 
 ``` bash
 smtp-user-enum -M VRFY -U users.txt -t <IP>
-smtp-user-enum -M EXPN -U admin1 -t <IP>
+smtp-user-enum -M EXPN -u admin1 -t <IP>
 smtp-user-enum -M RCPT -U users.txt -T <targets_file_list>
 smtp-user-enum -M EXPN -D example.com -U users.txt -t <IP>
 ```
