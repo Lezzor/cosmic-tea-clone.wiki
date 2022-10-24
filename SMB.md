@@ -14,12 +14,12 @@
 Hydra:
 `hydra -L <USER_LIST> -P <PASS_LIST> <IP> smb`
 
-## Exploiting NULL Sessions
+## Checking For NULL Sessions
 NULL Session Commands:
-+ `smbmap -H <IP>`
-+ `rpcclient -U "" -N <IP>`
-+ `smbclient -L \\\\<IP>\\<Share Name> -U '' -N`
-+ `crackmapexec smb <IP> -u '' -p ''`
++ List Shares and Permissions: `smbmap -H <IP>`
++ `rpcclient -U "" -N <IP>` <--- NEEDS TO BE TESTED
++ List Shares: `smbclient -L \\\\<IP>\\<Share Name> -U '' -N`
++ `crackmapexec smb <IP> -u '' -p ''` <--- NEEDS TO BE TESTED
 
 ## Authenticated Enumeration
 Full scan:
@@ -35,7 +35,6 @@ for u in $(cat users.txt);
 done | grep "User: 1"
 ```
 ## Mount Shares
-
 Mount Shares with smbclient: `smbclient \\\\<IP>\\<sharename>`
 
 Mount share with cifs-utils:
