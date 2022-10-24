@@ -28,7 +28,7 @@ Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/SMTP)
 Finger port:
 + TCP 79
 
-Reference: [LINK]
+Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Finger)
 
 ### Portmapper
 Portmapper ports:
