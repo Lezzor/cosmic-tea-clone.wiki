@@ -32,3 +32,14 @@ Supported hash formats for CrackMapExec:
 + `LMHash:NTHASH`
 + `NTHASH`
 
+
+User Enumeration:
+Enum4Linux: `enum4linux <IP>`
+
+Bash Script
+``` bash
+for u in $(cat users.txt);
+	do rpcclient -U "" <IP> -N --comand="lookupname $u";
+done | grep "User: 1"
+```
+
