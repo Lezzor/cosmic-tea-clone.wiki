@@ -10,8 +10,7 @@
 + `echo exit | smbclient -L \\\\<IP>`
 + `nmap --script smb-enum-share -p139,445 <IP>`
 
-### Brute Force Attack
-
+## Brute Force Attack
 Hydra:
 `hydra -L <USER_LIST> -P <PASS_LIST> <IP> smb`
 
