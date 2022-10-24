@@ -105,9 +105,9 @@ Cronjob and processes:
 + `ps -u $USER`: List processes run by the current user
 
 Privilege abuse indicators:
-+ `sudo -l | grep vim`: : Check if breakout program can be sudo'd
-+ `sudo -l | grep vi`: : Check if breakout program can be sudo'd
-+ `sudo -l | grep nmap`: : Check if breakout program can be sudo'd
++ `sudo -l | grep vim`: Check if breakout program can be sudo'd
++ `sudo -l | grep vi`: Check if breakout program can be sudo'd
++ `sudo -l | grep nmap`: Check if breakout program can be sudo'd
 + `find / -perm -4000 -type f 2>/dev/null` Find SUID files owned by root
 + `find -perm -2 -type f 2> /dev/null`: Find world writable files
 + `ls -al /etc/*.conf` List all conf files in /etc/
