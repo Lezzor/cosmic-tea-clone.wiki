@@ -18,6 +18,12 @@ If the remote host is running windows, check if it is vulnerable to eternal-blue
 
 Reference: [LINK]
 
+### SMTP
+SMTP Ports:
++ TCP 25
+
+Reference: [LINK]
+
 ### Portmapper
 Portmapper ports:
 + TCP/UDP 111
