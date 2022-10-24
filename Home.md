@@ -82,7 +82,7 @@ Perform MitM with Bettercap and ARP Spoofing (NOTE: Put HTTPS stuff here too): [
 When you compromise a new host, first set up some form of persistence so you don't have to rely on your initial exploit to get back into the host.
 Reference: [LINK]
 
-Gather info about the current environment host. 
+Gather info about the current environment host.     
 Linux Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Enumeration)
 
 Remember to fetch all the credentials: [LINK]  
