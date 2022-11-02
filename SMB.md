@@ -75,5 +75,5 @@ Run: `smbclient \\\\<IP>\\tmp -N`
 
 Then you can navigate into the rootfs folder and then can run SMB commands from the root directory on the machine.
 SMB Commands:
-`get <file>`: Download file
-`tar <attacker_file_path> *`: Download entire directory into tar file
++ `get <file>`: Download file
++ `tar <attacker_file_path> *`: Download entire directory into tar file
