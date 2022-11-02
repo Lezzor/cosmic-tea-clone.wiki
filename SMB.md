@@ -77,3 +77,4 @@ Then you can navigate into the rootfs folder and then can run SMB commands from 
 SMB Commands:
 + `get <file>`: Download file
 + `tar <attacker_file_path> *`: Download entire directory into tar file
++ `put <attacker_file>`: Upload the attacker_file
