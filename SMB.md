@@ -58,4 +58,3 @@ Supported hash formats for CrackMapExec:
 
 
 
-
