@@ -106,9 +106,7 @@ Use Unquoted Service Paths: [LINK]
 Use publicly available exploits: [LINK]
 
 ### Set Up Pivoting
-Enumerate the system: [LINK]
-
 Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
-
+Post Exploitation Enumeration: [[LINX]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Post-Exploitation-Enumeration)
 
 
