@@ -65,6 +65,8 @@ Use Known VNC Exploits: [LINK]
 
 If there is any login or basic authentication pages, run brute force tools: [LINK]
 
+If there are CGI scripts you can test for shellshock: [LINK]
+
 ### NFS
 If you see the following ports, you are working with SNMP:
 + TCP 2049
