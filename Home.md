@@ -65,7 +65,7 @@ Use Known VNC Exploits: [LINK]
 
 If there is any login or basic authentication pages, run brute force tools: [LINK]
 
-If there are CGI scripts you can test for shellshock: [LINK]
+If there are CGI scripts you can test for shellshock: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Shellshock)
 
 ### NFS
 If you see the following ports, you are working with SNMP:
