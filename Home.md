@@ -123,6 +123,13 @@ Use Unquoted Service Paths: [LINK]
 #### Linux
 Use publicly available exploits: [LINK]
 
+Enumerate the following:
++ System Information
++ Network Information
++ User and Permissions
++ Cleartext Credentials enumeration
++ Jobs and Tasks
+
 ### Set Up Pivoting
 Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
 Post Exploitation Enumeration: [[LINX]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Post-Exploitation-Enumeration)
