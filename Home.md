@@ -131,9 +131,18 @@ Enumerate the following:
     + Identify services to sniff
     + Identify DNS servers to attack
 + [User and Permissions](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Users-and-Permissions-Enumeration)
+    + Identify other target users and groups to attack
+    + Read sensitive configuration files from other users
+    + Edit scripts from other users to privilege escalate
 + [Cleartext Credentials enumeration](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Cleartext-Passwords-Enumeration)
+    + Cleartext credentials could give accounts for local systems and remote systems
 + [Jobs and Tasks](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Jobs-and-Tasks-Enumeration)
+    + Custom jobs which run as root or use higher privileges could be editable by the attacker
+    + We might be able to edit jobs to perform unanticipated actions
 + [Linux Services and Configuration Files Enumeration](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Services-and-Configuration-Files-Enumeration)
+    + Read configuration files for credentials/hashes
+    + Modify service configuration for privilege escalation
+    + Services may be outdated and vulnerable
 
 ### Set Up Pivoting
 Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
