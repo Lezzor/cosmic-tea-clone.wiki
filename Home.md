@@ -50,7 +50,7 @@ If you see the following ports you are working with NetBios or SMB:
 + TCP 139: Session Services
 + TCP 445
 
-Perform NetBios / SMB enumeration: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/SMB)
+Perform NetBios / SMB enumeration and attacks: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/SMB)
 
 ### SNMP
 If you see the following ports, you are working with SNMP:
