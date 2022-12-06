@@ -30,6 +30,11 @@ Finger port:
 
 Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Finger)
 
+### Java RMI
+Port: 1099
+
+Java RMI has known vulnerabilities: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Exploiting-Java-RMI)
+
 ### Portmapper
 Portmapper ports:
 + TCP/UDP 111
