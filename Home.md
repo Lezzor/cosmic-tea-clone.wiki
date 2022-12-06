@@ -125,7 +125,11 @@ Use publicly available exploits: [LINK]
 
 Enumerate the following:
 + [System Information](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-System-Information-Enumeration)
+    + Identify Version based vulnerabilities
 + [Network Information](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Network-Information-Enumeration)
+    + Identify additional targets
+    + Identify services to sniff
+    + Identify DNS servers to attack
 + [User and Permissions](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Users-and-Permissions-Enumeration)
 + [Cleartext Credentials enumeration](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Cleartext-Passwords-Enumeration)
 + [Jobs and Tasks](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Jobs-and-Tasks-Enumeration)
