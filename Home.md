@@ -70,7 +70,7 @@ If there are CGI scripts you can test for shellshock: [[LINK]](https://github.co
 ### Apache Tomcat
 There are brute force tools for Apache Tomcat: [LINK]
 
-You can deploy a backdoor using Apache Tomcat using WAR file: [LINK]
+You can deploy a backdoor using Apache Tomcat using WAR file: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Apache-Tomcat:-Malicious-.war-Deployment)
 
 ### NFS
 If you see the following ports, you are working with SNMP:
