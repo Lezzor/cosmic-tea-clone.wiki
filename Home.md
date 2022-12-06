@@ -78,7 +78,7 @@ There are brute force tools for Apache Tomcat: [[LINK]](https://github.com/Lezzo
 You can deploy a backdoor using Apache Tomcat using WAR file: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Apache-Tomcat:-Malicious-.war-Deployment)
 
 #### dRuby RMI
-Version 1.8 of dRuby RMI is vulnerable to an RCE: [LINK]
+Version 1.8 of dRuby RMI is vulnerable to an RCE: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/dRuby-RMI-RCE)
 
 ### NFS
 If you see the following ports, you are working with SNMP:
