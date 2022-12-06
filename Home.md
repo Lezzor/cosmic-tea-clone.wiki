@@ -67,8 +67,8 @@ If there is any login or basic authentication pages, run brute force tools: [LIN
 
 If there are CGI scripts you can test for shellshock: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Shellshock)
 
-### Apache Tomcat
-There are brute force tools for Apache Tomcat: [LINK]
+#### Apache Tomcat
+There are brute force tools for Apache Tomcat: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Apache-Tomcat:-Brute-Force)
 
 You can deploy a backdoor using Apache Tomcat using WAR file: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Apache-Tomcat:-Malicious-.war-Deployment)
 
