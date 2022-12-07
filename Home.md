@@ -124,6 +124,7 @@ Use Unquoted Service Paths: [LINK]
 Enumerate the following:
 + [System Information](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-System-Information-Enumeration)
     + Identify Version based vulnerabilities
+    + Find connected drives to expand attack surface
 + [Network Information](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Network-Information-Enumeration)
     + Identify additional targets
     + Identify services to sniff
