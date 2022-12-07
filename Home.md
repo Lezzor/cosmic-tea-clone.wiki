@@ -121,8 +121,6 @@ Use DLL Hijacking: [LINK]
 Use Unquoted Service Paths: [LINK]
 
 #### Linux
-
-
 Enumerate the following:
 + [System Information](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-System-Information-Enumeration)
     + Identify Version based vulnerabilities
@@ -152,7 +150,7 @@ For priv-esc binary targets, check if you can inject your own shared object libr
 
 Use publicly available exploits for services: [LINK]
 
-Leverage publicly available kernel exploits: [LINK]
+Leverage publicly available kernel exploits: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Kernel-Exploits)
 
 ### Set Up Pivoting
 Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
