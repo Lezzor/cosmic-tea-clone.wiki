@@ -1,4 +1,4 @@
-The Shared object search order on Linux is:
+The shared object search order on Linux is:
 1. Any directories specified by `-rpath-link` options (RPATH)
 2. Any directories specified by `-rpath` options (RPATH)
 3. Check `LD_RUN_PATH` and `LD_LIBRARY_PATH`
