@@ -148,6 +148,8 @@ If you identify a SUID binary or a common binary which you have sudo privileges 
 
 Escape Restricted shells: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Escape-Restricted-Shells)
 
+For priv-esc binary targets, check if you can inject your own shared object libraries: [LINK]
+
 ### Set Up Pivoting
 Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
 Post Exploitation Enumeration: [[LINX]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Post-Exploitation-Enumeration)
