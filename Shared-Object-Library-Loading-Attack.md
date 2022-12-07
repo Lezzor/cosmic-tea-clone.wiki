@@ -6,9 +6,9 @@ The shared object search order on Linux is:
 5. Default lib directories `/lib`  and `/usr/lib`, 
 6. Directories defined in `/etc/ld.so.conf`
 
-Do exploit Code Injection by shared library loading we need to:
+Do exploit use the code Injection by shared library loading attack we need to:
 1. Determine the shared objects loaded by an executable
-2. Determine if the app was compiled with the `RPATH` or `RUNPATH` options and see if we can write to them 
+2. Determine if the app was compiled with the `RPATH` or `RUNPATH` options and see if we can write to to those directories
 
 Determine shared object libraries used by a program using `ldd`:
 Usage: 
