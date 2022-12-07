@@ -121,7 +121,7 @@ Use DLL Hijacking: [LINK]
 Use Unquoted Service Paths: [LINK]
 
 #### Linux
-Use publicly available exploits: [LINK]
+
 
 Enumerate the following:
 + [System Information](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-System-Information-Enumeration)
@@ -148,7 +148,11 @@ If you identify a SUID binary or a common binary which you have sudo privileges 
 
 Escape Restricted shells: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Escape-Restricted-Shells)
 
-For priv-esc binary targets, check if you can inject your own shared object libraries: [LINK]
+For priv-esc binary targets, check if you can inject your own shared object libraries: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Shared-Object-Library-Loading-Attack)
+
+Use publicly available exploits for services: [LINK]
+
+Leverage publicly available kernel exploits: [LINK]
 
 ### Set Up Pivoting
 Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
