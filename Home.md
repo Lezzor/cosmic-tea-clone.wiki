@@ -146,6 +146,8 @@ Enumerate the following:
 
 If you identify a SUID binary or a common binary which you have sudo privileges on, check out the following site for breakout methods using those binaries: https://gtfobins.github.io
 
+Escape Restricted shells: [LINK]
+
 ### Set Up Pivoting
 Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
 Post Exploitation Enumeration: [[LINX]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Post-Exploitation-Enumeration)
