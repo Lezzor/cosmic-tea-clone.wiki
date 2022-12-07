@@ -14,7 +14,7 @@ cat /etc/NetworkManager/system-connections/* | grep -E "^id|^psk"
 ```
 Search for "password" string in conf files:
 ``` bash
-grep "password" /etc/*.conf 2> /dev/null
+grep -r "password" /etc/*.conf 2> /dev/null
 ```
 PGP Keys:
 ``` bash
