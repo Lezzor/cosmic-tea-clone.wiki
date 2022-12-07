@@ -109,7 +109,7 @@ Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Post-Exploit
 Gather info about the current environment host.     
 + Linux Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Enumeration)
 
-Remember to fetch all the credentials: [LINK]  
+Remember to fetch all the credentials: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Credential-Harvesting)  
 Remember you can use the gathered hashes for pass-the-hash attacks: [LINK]
 
 ### Privilege Escalaton
