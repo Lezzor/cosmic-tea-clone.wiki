@@ -158,7 +158,7 @@ Host has SSH refer to: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/
 
 Host has Samba: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Lateral-Movement-via-Samba)
 
-Host has Firefox refer to: [LINK]
+Host has Firefox refer to: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Lateral-Movement-via-Firefox)
 
 #### Set Up Pivoting
 Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
