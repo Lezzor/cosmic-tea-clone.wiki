@@ -152,8 +152,12 @@ For priv-esc binary targets, check if you can inject your own shared object libr
 Use publicly available exploits for services: [LINK]
 
 Leverage publicly available kernel exploits: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Kernel-Exploits)
+### After Obtaining Root
+#### Lateral Movement
+Host has SSH refer to: [LINK]
+Host has Firefox refer to: [LINK]
 
-### Set Up Pivoting
+#### Set Up Pivoting
 Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
 Post Exploitation Enumeration: [[LINX]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Post-Exploitation-Enumeration)
 
