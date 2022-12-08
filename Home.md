@@ -155,6 +155,9 @@ Leverage publicly available kernel exploits: [[LINK]](https://github.com/Lezzor/
 ### After Obtaining Root
 #### Lateral Movement
 Host has SSH refer to: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Lateral-Movement-via-SSH)
+
+Host has Samba: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Lateral-Movement-via-Samba)
+
 Host has Firefox refer to: [LINK]
 
 #### Set Up Pivoting
