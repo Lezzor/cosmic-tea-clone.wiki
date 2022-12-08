@@ -154,7 +154,7 @@ Use publicly available exploits for services: [LINK]
 Leverage publicly available kernel exploits: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Kernel-Exploits)
 ### After Obtaining Root
 #### Lateral Movement
-Host has SSH refer to: [LINK]
+Host has SSH refer to: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Linux-Lateral-Movement-via-SSH)
 Host has Firefox refer to: [LINK]
 
 #### Set Up Pivoting
