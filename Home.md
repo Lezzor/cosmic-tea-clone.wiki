@@ -164,4 +164,6 @@ Host has Firefox refer to: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/w
 Set up pivoting: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Pivoting)
 Post Exploitation Enumeration: [[LINX]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Post-Exploitation-Enumeration)
 
+## Mid-exam I am crying
 
+What can go wrong with metasploit: [LINK]
