@@ -3,7 +3,7 @@ Once you boot up a meterpreter session on a remote host, you can route your Meta
 ``` bash
 run autoroute -s [network_id]/[subnet_mask]
 # Modern method of doing this is using the below in meterpreter
-run post/windows/manage/autoroute
+run /windows/manage/autoroute
 ```
 If you want to run tools outside of Metasploit through tunnel boot up a SOCKS proxy using Metasploit
 ```
