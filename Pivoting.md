@@ -1,6 +1,6 @@
 ## Autoroute
 Once you boot up a meterpreter session on a remote host, you can route your Metasploit traffic through that remote host using the autoroute module:
-``` 
+``` bash
 run autoroute -s [network_id]/[subnet_mask]
 # Modern method of doing this is using the below in meterpreter
 run post/windows/manage/autoroute
