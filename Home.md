@@ -166,4 +166,4 @@ Post Exploitation Enumeration: [[LINX]](https://github.com/Lezzor/cosmic-tea-clo
 
 ## Mid-exam I am crying
 
-What can go wrong with metasploit: [LINK]
+What can go wrong with metasploit: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Metasploit-Troubleshooting)
