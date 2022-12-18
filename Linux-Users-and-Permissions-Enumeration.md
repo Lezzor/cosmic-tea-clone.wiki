@@ -24,7 +24,7 @@ for user in $(cat /etc/passwd | cut -f1 -d":"); do id $user; done
 ```
 All UID 0 Accounts:
 ``` bash
-cat /etc/passwed | cut -f1,3,4 -d":" |grep "0:0" | cut -f1 -d":" | awk '{print $1}'
+cat /etc/passwd | cut -f1,3,4 -d":" |grep "0:0" | cut -f1 -d":" | awk '{print $1}'
 ```
 Find files with "history" in their name:
 ``` bash
