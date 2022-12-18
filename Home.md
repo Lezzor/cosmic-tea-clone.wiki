@@ -60,7 +60,7 @@ If you see the following ports, you are working with SNMP:
 Reference: [LINK]
 
 ### SSH
-Run brute force tools: [LINK]
+Run brute force tools: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/SSH-Bruteforce)
 
 ### VNC
 Run brute force tools: [LINK]
