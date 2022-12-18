@@ -66,6 +66,11 @@ Run brute force tools: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/
 Run brute force tools: [LINK]
 Use Known VNC Exploits: [LINK]
 
+### SQL
+#### MySQL
+Brute Force: [LINK]
+
+
 ### Web app
 
 If there is any login or basic authentication pages, run brute force tools: [LINK]
