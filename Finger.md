@@ -6,5 +6,5 @@ User enumeration:
 ``` bash
 for name in $(cat /usr/share/wordlists/metasploit/unix_users.txt);
 	do finger $name@<ip>;
-done > vald_users.txt
+done
 ```
