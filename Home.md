@@ -68,7 +68,8 @@ Use Known VNC Exploits: [LINK]
 
 ### SQL
 #### MySQL
-Brute Force: [LINK]
+Brute Force: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/MySQL-Brute-Force)
+
 
 
 ### Web app
