@@ -121,6 +121,7 @@ Remember you can use the gathered hashes for pass-the-hash attacks: [LINK]
 ### Privilege Escalaton
 #### Windows
 Enumerate the system: [LINK]
+If a connected host has SMB enabled: [LINK]
 
 Use publicly available exploits: [LINK]  
 Use DLL Hijacking: [LINK]  
