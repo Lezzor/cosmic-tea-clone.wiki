@@ -4,7 +4,7 @@ Host identification:
 `netdiscover -r 10.10.10.0/24`
 
 Scan a remote host using:
-`sudo nmap -p- -sC -sV -vv -T4 -oA <subdomain> <target>`
+`sudo nmap -Pn -p- -sC -sV -vv -T4 -oA <subdomain> <target>`
 
 Then scan for UDP Ports:
 
