@@ -121,7 +121,8 @@ Remember you can use the gathered hashes for pass-the-hash attacks: [LINK]
 ### Privilege Escalaton
 #### Windows
 Enumerate the system: [LINK]
-If a connected host has SMB enabled: [LINK]
+
+If a connected host has SMB enabled: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Enumerating-SMB-From-Network-Workstation)
 
 Use publicly available exploits: [LINK]  
 Use DLL Hijacking: [LINK]  
