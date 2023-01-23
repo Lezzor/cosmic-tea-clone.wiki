@@ -14,3 +14,5 @@ run
 ```
 Whenever running a command in bash, prepend it with `proxychains -q` and it will go through the SOCKS proxy. You can test this using a known remote host like so:
 `proxychains -q nmap -p80  -T4 -Pn -sT [TARGET_IP]`
+
+**AVOID USING SUDO WITH NMAP IN PROXYCHAINS**
