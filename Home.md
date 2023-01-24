@@ -57,7 +57,7 @@ If you see the following ports, you are working with SNMP:
 + UDP 161
 + UDP 162
 
-Reference: [LINK]
+Reference: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/SNMP)
 
 ### SSH
 Run brute force tools: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/SSH-Bruteforce)
