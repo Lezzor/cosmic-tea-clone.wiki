@@ -9,7 +9,7 @@ Boot up a Wireshark session
 
 After identifying the remote hosts, perform DNS recon: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/DNS-Recon#dns-recon)
 
-Run Nessus against the remote hosts: [LINK]
+Run Nessus against the remote hosts: [[LINK]](https://github.com/Lezzor/cosmic-tea-clone/wiki/Nessus)
 
 ## Exploitation
 
