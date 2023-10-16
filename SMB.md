@@ -4,6 +4,12 @@
 + Vuln: `sudo nmap -sV -p445 --script 'not brute and not dos and smb-*' -vv -d --script-args=unsafe=1 -T4 -oA <subdomain>_smb_vuln <IP>`
 + Scan for vulnerabilities:`nmap --script smb-vuln* -p139,445 <IP>`
 
+## NetBIOS Scan
+
+```bash
+sudo nbtscan -r <IP>
+```
+
 ## Listing Shares
 
 + `smbmap -H <IP>`
