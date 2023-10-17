@@ -7,3 +7,8 @@ You can also run snmpwalk, but the nmap scan is better anyway: `snmpwalk -c publ
 
 Usually, just enumerate users, services, and programs.
 Then try to use the users for a brute force attack
+
+You can also brute force using:
+```bash
+onesixytone -c <bforce_wordlist> -i <ip_addr_list>
+```
