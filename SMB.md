@@ -18,7 +18,7 @@ sudo nbtscan -r <IP>
 
 ## Brute Force Attack
 Hydra:
-`hydra -L <USER_LIST> -P <PASS_LIST> <IP> smb`
+`hydra -e nsr -L <USER_LIST> -P <PASS_LIST> <IP> smb`
 
 ## Checking For NULL Sessions
 NULL Session Commands:
