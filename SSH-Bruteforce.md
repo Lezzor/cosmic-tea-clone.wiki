@@ -1,6 +1,6 @@
 Hydra
 ``` bash
-hydra -L <username_wordlist> -P <password_wordlist> ssh://<target_IP> -T <threads>
+hydra -e nsr -L <username_wordlist> -P <password_wordlist> ssh://<target_IP> -T <threads>
 ```
 Patator:
 ``` bash
