@@ -21,6 +21,11 @@ Hydra:
 `hydra -e nsr -L <USER_LIST> -P <PASS_LIST> <IP> smb`
 
 ## Checking For NULL Sessions
+Easy SMB NULL Session access:
+```bash
+impacket-smbclient <IP>
+```
+
 NULL Session Commands:
 + List Shares and Permissions: `smbmap -H <IP>`
 + `rpcclient -U "" -N <IP>` <--- NEEDS TO BE TESTED
